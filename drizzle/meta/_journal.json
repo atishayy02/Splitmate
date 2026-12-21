@@ -1,0 +1,10 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    { "idx": 0, "version": "7", "when": 1792569600000, "tag": "0000_init", "breakpoints": true },
+    { "idx": 1, "version": "7", "when": 1792569601000, "tag": "0001_audit_and_idempotency", "breakpoints": true },
+    { "idx": 2, "version": "7", "when": 1792738800000, "tag": "0002_pairwise_cutover_lifecycle", "breakpoints": true },
+    { "idx": 3, "version": "7", "when": 1792825200000, "tag": "0003_session_revocation", "breakpoints": true }
+  ]
+}
